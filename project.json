@@ -1,0 +1,17 @@
+{
+  "number": 473,
+  "name": "mariadb-reconcile-analyzer",
+  "title": "MariaDB Reconcile Analyzer",
+  "niche": "invoice and payment reconciliation",
+  "target_user": "finance operations",
+  "primary_skill": "MariaDB SQL",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "compare records and explain the largest drivers for invoice and payment reconciliation.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain mariadb-reconcile addresses invoice and payment reconciliation; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 48,
+  "workflow_index": 3
+}
